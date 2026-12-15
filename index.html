@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【ポートフォリオ制作】不動産HP</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,500,0,0&icon_names=map_search,partner_exchange,family_home" />
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <img src="images/logo.jpeg" alt="YUIRO不動産ロゴ" class="header-logo">
+        <nav class="header-nav">
+          <ul>
+            <li><a href="#" class="nav">HOME</a></li>
+            <li><a href="#" class="nav">MENU</a></li>
+            <li><a href="#" class="nav btn-info">予約・お問い合わせ</a></li>
+          </ul>
+        </nav>
+      </div>  
+    </header>
+
+    <main>
+      <div class="main-color">
+        <section class="main-header">
+          <div class="main-home">
+            <h1>家族の笑顔をつむぐ、<br>
+                理想の住まい探し
+            </h1>
+            <p>地域密着の確かな提案と丁寧なサポートで、<br>
+              あなたの暮らしを形にします。
+            </p>
+          </div>
+          <img class="home-img" src="images/home.jpeg" alt="住宅の内装">
+        </section>
+      </div>
+
+      <section class="search">
+        <div class="section-top">
+          <ul class="search-list">
+            <li><button type="button" class="tab-btn tab-active">買う</button></li>
+            <li><button type="button" class="tab-btn">借りる</button></li>
+            <li><button type="button" class="tab-btn">売却予定</button></li>
+          </ul>
+        </div>
+        <div class="section-bottom">
+          <form action="#">
+            <select name="area">
+              <option value="" selected>エリアから探す</option>
+              <option value="hokubu">北部</option>
+              <option value="chubu">中部</option>
+              <option value="nanbu">南部</option>
+              <option value="ritou">離島</option>
+            </select>
+            <select name="price">
+              <option value="" selected>価格・家賃</option>
+              <option value="low">～2000万円</option>
+              <option value="middle">2000万円～4000万円</option>
+              <option value="high">4000万円以上</option>
+            </select>
+              <select name="floorplan">
+              <option value="" selected>間取り</option>
+              <option value="1ldk">～1LDK</option>
+              <option value="2ldk">2LDK</option>
+              <option value="3ldk">3LDK</option>
+              <option value="up3ldk">3LDK以上</option>
+            </select>
+            <button type="submit">この条件で検索する</button>
+          </form>
+        </div>
+      </section>
+      <section class="recommend-section">
+        <h2>おすすめ物件</h2>
+        <ul class="recommend-list">
+          <li><img src="images/property1.jpeg" alt="パワーヒル外観">
+            <p>【駅から徒歩5分】パワーヒル南風原(3LDK)</p>
+            <p class="recommend-price">3480万円</p>
+            <p>島尻郡南風原町/専有面積72.50㎡/築5年</p>
+            <a href="#">詳細を見る</a>
+          </li>
+          <li><img src="images/property2.jpeg" alt="メゾン・ダリ―内装">
+            <p>【リノベーション済】メゾン・ダリ―(2LDK)</p>
+            <p class="recommend-price">2789万円</p>
+            <p>那覇市首里/専有面積65.20㎡/築12年</p>
+            <a href="#">詳細を見る</a>
+          </li>
+          <li><img src="images/property3.jpeg" alt="The・Green内装">
+            <p>【陽当たり良好】The・Green(3LDK)</p>
+            <p class="recommend-price">3980万円</p>
+            <p>浦添市前田/専有面積78.10㎡/築2年</p>
+            <a href="#">詳細を見る</a>
+          </li>
+        </ul>
+      </section>
+      <section class="strong-section">
+        <div class="strong">
+          <h2>当社の強み</h2>
+          <p class="reason">YUIRO不動産が選ばれる3つの理由</p>
+          <ul class="strong-list">
+            <li>
+              <span class="material-symbols-outlined">map_search</span>
+              <h3>地域密着の豊富な情報量</h3>
+              <p>地域密着ならではの豊富な物件情報と、地元に根ざしたネットワークで理想の住まいをご提案いたします。</p> 
+            </li>
+            <li>
+              <span class="material-symbols-outlined">partner_exchange</span>
+              <h3>親身に寄り添う個別相談</h3>
+              <p>お客様一人ひとりのご希望やご状況に寄り添い、物件探しから契約手続きまで丁寧にお手伝いいたします。</p>
+            </li>
+            <li>
+              <span class="material-symbols-outlined">family_home</span>
+              <h3>リノベーション・資金計画の提案</h3>
+              <p>購入後のリフォーム・リノベーションや、無理のないライフプランに合わせた資金計画をご提案いたします。</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="voice-section">
+        <h2>お客様の声</h2>
+        <ul class="voice-list">
+          <li>
+            <span class="star">★★★★★</span>
+            <p>親身になって条件に合う物件を探してくれました。丁寧な対応で安心して購入できました。ありがとうございました。</p>
+            <small>（30代ご家族）</small>
+          </li>
+          <li>
+            <span class="star">★★★★★</span>
+            <p>リノベーションの相談から資金計画まで安心してお任せできました。</p>
+            <small>（40代ご家族）</small>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-section">
+        <nav class="footer-nav">
+          <ul>
+            <li><a href="#" class="nav-footer">会社概要</a></li>
+            <li><a href="#" class="nav-footer">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
+        <small>&copy; 2026 YUIRO REAL ESTATE</small>
+      </div>
+    </footer>
+  </body>
+</html>
